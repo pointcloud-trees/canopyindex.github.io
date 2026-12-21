@@ -1053,4 +1053,271 @@ export const METHODS: Method[] = [
     year: 2026, // TODO verify: repo creation year
   },
   // ---- END AUTO-DRAFTED ----
+  // ---- AUTO-DRAFTED by scripts/scan-new-methods.mjs (scan: 2026-12-21) ----
+  // These are live catalog entries: merging the PR publishes every entry left here.
+  // Check each field against the repo and paper, fix anything marked TODO, and delete
+  // entries that don't belong (add their repo to scripts/ignored-repos.txt so they're
+  // never suggested again). The comments are harmless if left in.
+  {
+    id: "mist",
+    name: "mist",
+    authors: "Junpei Kariyazono", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "Manual Individual tree Segmentation Tool. A 3D tool dedicated to manual correction of individual-tree segmentation results. Lightweight and intuitive, it provides the essential tools for the task.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/junpei-kariyazono/mist",
+    homepage: "https://zenodo.org/records/24825386",
+    language: "Python",
+    license: "GPL-3.0",
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "rtreenet",
+    name: "RTreeNet",
+    authors: "Chocolate-37", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "A Fine-Scale Segmentation Method for Individual Rubber Trees Based on UAV LiDAR Point Cloud", // TODO rewrite: copied from repo description
+    repo: "https://github.com/Chocolate-37/RTreeNet",
+    language: "Python",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["ULS"], // TODO verify: inferred from keywords
+    year: 2025, // TODO verify: repo creation year
+  },
+  {
+    id: "2025-lidar-pctools",
+    name: "2025_LiDAR_PCTools",
+    authors: "千城暮雪", // TODO verify: GitHub owner name, no paper found
+    summary: "🌲 C++/PCL LiDAR point cloud processing & individual tree segmentation toolkit", // TODO rewrite: copied from repo description
+    repo: "https://github.com/Qua-Drant/2025_LiDAR_PCTools",
+    language: "C++",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2025, // TODO verify: repo creation year
+  },
+  {
+    id: "pythondottedpointcloudwalkterminal",
+    name: "PythonDottedPointCloudWalkTerminal",
+    authors: "SUDARSHAN KISHOR CHAUDHARI", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "A walk down a forest path that looks 3D-scanned, drawn as grey-white and green dots in your terminal, where the far end of the path twists into a vortex and lets go.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/SUDARSHANCHAUDHARI/PythonDottedPointCloudWalkTerminal",
+    homepage: "https://pointcloudwalk-three.sudarshantechlabs.com",
+    language: "Python",
+    license: "MIT",
+    properties: [], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "threejsdottedpointcloudwalk",
+    name: "ThreeJSDottedPointCloudWalk",
+    authors: "SUDARSHAN KISHOR CHAUDHARI", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "A walk down a forest path that looks 3D-scanned, three million points of grey-white and green on black, where the far end of the path twists into a vortex and lets go, rendered live with three.js.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/SUDARSHANCHAUDHARI/ThreeJSDottedPointCloudWalk",
+    homepage: "https://pointcloudwalk-three.sudarshantechlabs.com",
+    language: "HTML",
+    license: "MIT",
+    properties: [], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "terrestrial-laser-scanning-treepartseg",
+    name: "Terrestrial-Laser-Scanning-TreePartSeg",
+    authors: "ChiGuadecha", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "TreePartSeg segments single-tree TLS point clouds into trunk, branch and leaf with Point Transformer V3, geometry-driven pseudo-labels and structure-aware post-processing. It keeps the trunk continuous and recovers fine…", // TODO rewrite: copied from repo description
+    repo: "https://github.com/ChiGuadecha/Terrestrial-Laser-Scanning-TreePartSeg",
+    language: "Python",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["stem-diameter", "qsm-branches-biomass", "leaf-wood", "tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["TLS"], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "azorean-forests-height",
+    name: "Azorean_forests_height",
+    authors: "Sébastien Lhoumeau", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "Julia workflows for deriving and filtering 1 m Azorean forest vegetation-height rasters from classified aerial LiDAR point clouds.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/SebEyes/Azorean_forests_height",
+    language: "HTML",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["height-crown"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "diversa-mls-preprocessing",
+    name: "diversa_mls_preprocessing",
+    authors: "Jens Wiesehahn", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "MLS point cloud preprocessing for DIVERSA forest plots: cleaning, ALS alignment and tree segmentation in R.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/wiesehahn/diversa_mls_preprocessing",
+    language: "R",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["MLS", "ALS"], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "agri3d-crop-phenotyping",
+    name: "agri3d-crop-phenotyping",
+    authors: "Guilherme Frutuoso", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "An end-to-end 3D agricultural perception pipeline that processes LiDAR point clouds, performs deep-learning-based segmentation, reconstructs individual plants/trees, and converts 3D geometry into plant-level…", // TODO rewrite: copied from repo description
+    repo: "https://github.com/GuilhermeFrAlmeida/agri3d-crop-phenotyping",
+    language: "Python",
+    license: "Apache-2.0",
+    properties: ["qsm-branches-biomass", "tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "dualcrown3d",
+    name: "dualcrown3d",
+    authors: "Maciej Wielgosz", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "DualCrown3D: Dual-Head Instance Segmentation of Individual Tree Crowns from ALS Point Clouds", // TODO rewrite: copied from repo description
+    repo: "https://github.com/maciekwielgosz/dualcrown3d",
+    language: "Python",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["height-crown", "tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["ALS"], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "treesegpy",
+    name: "TreeSegPy",
+    authors: "Stereńczak et al.", // TODO verify: from a paper that may not be this method's
+    summary: "Tree/non-tree segmentation in TLS-scanned forest point cloud", // TODO rewrite: copied from repo description
+    repo: "https://github.com/DijoG/TreeSegPy",
+    paper: "https://doi.org/10.1038/s41597-026-07269-1", // TODO verify, may be the wrong paper (first on-topic paper cited in README): "A Central European tree species dataset of annotated terrestrial laser scanning…"
+    language: "Python",
+    license: "MIT",
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["TLS"], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: paper year
+  },
+  {
+    id: "point-cloud-segmentation",
+    name: "point-cloud-segmentation",
+    authors: "taru", // TODO verify: GitHub owner name, no paper found
+    summary: "This is the main algorithm for point cloud segmentation of fruit trees.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/tarulinn/point-cloud-segmentation",
+    language: "Python",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "urban-roadside-tree-segmentation",
+    name: "urban-roadside-tree-segmentation",
+    authors: "HaoXi Tian", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "Individual-tree segmentation from mobile LiDAR point clouds for Track 3 of the 9th National LiDAR Conference Point Cloud Data Intelligent Analysis Competition.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/thx082700/urban-roadside-tree-segmentation",
+    language: "Unknown",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["MLS"], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "forinstance-lidar-tree-detection",
+    name: "forinstance-lidar-tree-detection",
+    authors: "Puliti et al.", // TODO verify: from a paper that may not be this method's
+    summary:
+      "Individual-tree detection from UAV LiDAR point clouds (FOR-instance benchmark): CHM + local-maximum-filter + watershed segmentation, validated against real per-point tree labels. Precision 0.38 / recall 0.32 on a dense…", // TODO rewrite: copied from repo description
+    repo: "https://github.com/patitostyle/forinstance-lidar-tree-detection",
+    paper: "https://arxiv.org/abs/2309.01279", // TODO verify, may be the wrong paper (first on-topic paper cited in README): "FOR-instance: a UAV laser scanning benchmark dataset for semantic and instance…"
+    language: "Python",
+    license: "MIT",
+    properties: ["stem-diameter", "height-crown", "qsm-branches-biomass", "tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["ULS", "ALS"], // TODO verify: inferred from keywords
+    year: 2023, // TODO verify: paper year
+  },
+  {
+    id: "canopy-segmentation-showcase",
+    name: "canopy-segmentation-showcase",
+    authors: "LukSlow", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "A showcase of synthetic-to-real data generation and semantic segmentation for tree canopies using RGB and point cloud projections in forestry and urban settings.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/slowiklukasz/canopy-segmentation-showcase",
+    language: "Unknown",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["height-crown", "tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "lasrpipeline",
+    name: "lasRpipeline",
+    authors: "Francesco Pirotti @Earth Sensing Lab", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "provides wrapper functions for parallel processing of typical forestry lidar workflow, from raw point cloud to tree segmentation", // TODO rewrite: copied from repo description
+    repo: "https://github.com/fpirotti/lasRpipeline",
+    language: "R",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2025, // TODO verify: repo creation year
+  },
+  {
+    id: "crownsegmentr-2",
+    name: "crownsegmentr",
+    authors: "Ferraz et al.", // TODO verify: from a paper that may not be this method's
+    summary:
+      ":exclamation: This is a read-only mirror of the CRAN R package repository.  crownsegmentr — Tree Crown Segmentation in Airborne LiDAR Point Clouds. Homepage: https://github.com/Lenostatos/crownsegmentr", // TODO rewrite: copied from repo description
+    repo: "https://github.com/cran/crownsegmentr",
+    paper: "https://doi.org/10.1016/j.rse.2016.05.028", // TODO verify, may be the wrong paper (first on-topic paper cited in README): "Lidar detection of individual tree size in tropical forests"
+    language: "C++",
+    license: "GPL-3.0",
+    properties: ["height-crown", "tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: ["ALS"], // TODO verify: inferred from keywords
+    year: 2016, // TODO verify: paper year
+  },
+  {
+    id: "diplomski",
+    name: "Diplomski",
+    authors: "lovroruzman", // TODO verify: GitHub owner name, no paper found
+    summary: "Point Cloud Segmentation and Filtering for Tree Isolation Using Machine Learning", // TODO rewrite: copied from repo description
+    repo: "https://github.com/lovroruzman/Diplomski",
+    language: "Jupyter Notebook",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["tree-stem-detection"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "tls-leaf-wood-active-learning",
+    name: "tls-leaf-wood-active-learning",
+    authors: "안녕하세요김연호입니다잘부탁드리겠습니다", // TODO verify: GitHub owner name, no paper found
+    summary: "Acquisition strategies for active learning in TLS leaf–wood separation.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/kimyeonhom1-commits/tls-leaf-wood-active-learning",
+    language: "Python",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["leaf-wood"], // TODO verify: inferred from keywords
+    inputs: ["TLS"], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  {
+    id: "stemsure",
+    name: "StemSure",
+    authors: "Jett Foote", // TODO verify: GitHub owner name, no paper found
+    summary:
+      "Forest LiDAR point-cloud DBH measurement software with candidate-level geometry and quality-control records; free paper reproduction, other uses by permission.", // TODO rewrite: copied from repo description
+    repo: "https://github.com/flytoee/StemSure",
+    language: "Python",
+    license: "Unknown", // TODO verify: check LICENSE file in repo
+    properties: ["stem-diameter"], // TODO verify: inferred from keywords
+    inputs: [], // TODO verify: inferred from keywords
+    year: 2026, // TODO verify: repo creation year
+  },
+  // ---- END AUTO-DRAFTED ----
 ];
